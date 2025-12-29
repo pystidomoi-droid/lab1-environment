@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
-python -m pytest -q && exit 0 || exit 1
+python3 -m pytest -q && exit 0 || exit 1
 
